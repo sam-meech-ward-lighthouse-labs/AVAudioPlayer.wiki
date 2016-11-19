@@ -1,5 +1,6 @@
 # AVFoundation
 
+(Apple's AVFoundation Docs)[https://developer.apple.com/av-foundation/]
 
 ## Playing Audio
 
@@ -62,6 +63,11 @@ Now that we have our audio player initialized with the file, we're ready to play
 2. Once we're prepared, the only thing left to do is play. You should now hear the audio when you press your button.
 
 
+> *Note*:
+Having created and initialized an audio player, you must retain it, typically by assigning it to an instance property. Assigning an audio player to a local variable and telling it to play, and hearing nothing — because the player has gone out of existence immediately, before it has a chance even to start playing — is a common beginner mistake.
+programming-ios-10
+
+
 ## Stopping audio
 
 It is common these days to have a play button that doubles as a pause or stop button. Change your play audio action code to toggle between playing and stopping the audio file.
@@ -85,9 +91,4 @@ It is common these days to have a play button that doubles as a pause or stop bu
 ## AVAudioPlayerDelegate
 
 Like everything else in iOS `AVAudioPlayer` has a delegate so that it can notify us about helpful information, like when an audio file finishes playing. Look at the [AVAudioPlayerDelegate Documentation](https://developer.apple.com/reference/avfoundation/avaudioplayerdelegate) to see the possible methods you can use.
-
-
-> *Note*:
-Having created and initialized an audio player, you must retain it, typically by assigning it to an instance property. Assigning an audio player to a local variable and telling it to play, and hearing nothing — because the player has gone out of existence immediately, before it has a chance even to start playing — is a common beginner mistake.
-programming-ios-10
 
